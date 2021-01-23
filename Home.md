@@ -3,6 +3,8 @@
 ## Index
 - [Setting](#Setting)
 - [React Design Pattern](#React-Design-Pattern)
+  + [Presentational & Container Pattern](###Presentational-&-Container-Pattern)
+  + [Atomic Pattern](###Atomic-Pattern)
 
 ## ⚙Setting
 [Notion](https://www.notion.so/Webpack-Babel-Typescript-a488d838ff4047959f5b2440e233000b) 을 참고하여 
@@ -13,7 +15,7 @@
 
 
 ## 🎨React Design Pattern
-### 1. Presentational & Container 
+### 1. Presentational & Container Pattern
 <img src = "https://www.fullstackreact.com/assets/images/p/7-presentational-and-container-components/container-and-presentational.jpg" width="400px">
 
 - __Presentational__ 컴포넌트
