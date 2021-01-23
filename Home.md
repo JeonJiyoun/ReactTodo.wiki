@@ -34,7 +34,7 @@
   + 데이터의 소스역할 -> 거의 stateful
 
 
-### 1. Atomic Pattern
+### 2. Atomic Pattern
 <img src = "https://media.vlpt.us/images/thsoon/post/28542730-8c62-4f10-bab5-ab31183fcc74/image.png" width = "400px">
 
 > 뷰를 Atoms(원자) -> Molecules(분자) -> Organisms(유기체) -> Templates -> Pages 순으로 작은 것들을 만들고, 결합해 좀 더 큰 단위의 뷰를 만들어 나가는 디자인 시스템
