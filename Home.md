@@ -51,6 +51,7 @@
   + depth가 깊은 폴더구조
 
 <img src = "https://media.vlpt.us/images/thsoon/post/b9aa9272-b181-4831-9844-79e3f8124b3c/image.png" width = "400px">
+
 - __Atoms__
   + 해당 설계의 최소 단위
   + form, input ,button 같은 HTML의 태그나 최소의 기능을 가진 기능의 커스텀 태그 컴포넌트
