@@ -1,10 +1,10 @@
 # ✨React 로 구현한 To-do List✨
 
 ## Index
-- [Setting](#Setting)
-- [React Design Pattern](#React-Design-Pattern)
-  + [Presentational & Container Pattern](#Presentational-&-Container-Pattern)
-  + [Atomic Pattern](#Atomic-Pattern)
+- [Setting](#setting)
+- [React Design Pattern](#react-design-pattern)
+  + [Presentational & Container Pattern](#1-presentational-&-container-pattern)
+  + [Atomic Pattern](#2-atomic-pattern)
 
 ## ⚙Setting
 [Notion](https://www.notion.so/Webpack-Babel-Typescript-a488d838ff4047959f5b2440e233000b) 을 참고하여 
