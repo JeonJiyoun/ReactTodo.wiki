@@ -33,6 +33,10 @@
   + __데이터 Fetching__ 등을 위한 state가 존재
   + 데이터의 소스역할 -> 거의 stateful
 
+- ___폴더구조 Ex___
+  > / 페이지 / index, container, presenter
+  <img src = "https://user-images.githubusercontent.com/29085286/105580451-e49c6400-5dcf-11eb-8510-e9487280cd02.PNG" width = "200px">
+
 
 ### 2. Atomic Pattern
 <img src = "https://media.vlpt.us/images/thsoon/post/28542730-8c62-4f10-bab5-ab31183fcc74/image.png" width = "400px">
