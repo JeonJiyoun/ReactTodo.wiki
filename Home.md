@@ -3,8 +3,8 @@
 ## Index
 - [Setting](#Setting)
 - [React Design Pattern](#React-Design-Pattern)
-  + [Presentational & Container Pattern](###Presentational-&-Container-Pattern)
-  + [Atomic Pattern](###Atomic-Pattern)
+  + [Presentational & Container Pattern](###1.-Presentational-&-Container-Pattern)
+  + [Atomic Pattern](###2.-Atomic-Pattern)
 
 ## ⚙Setting
 [Notion](https://www.notion.so/Webpack-Babel-Typescript-a488d838ff4047959f5b2440e233000b) 을 참고하여 
