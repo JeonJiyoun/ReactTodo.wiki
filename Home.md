@@ -49,3 +49,21 @@
 - __단점__
   + 오랜 기간의 디자인 설계
   + depth가 깊은 폴더구조
+
+<img src = "https://media.vlpt.us/images/thsoon/post/b9aa9272-b181-4831-9844-79e3f8124b3c/image.png" width = "400px">
+- __Atoms__
+  + 해당 설계의 최소 단위
+  + form, input ,button 같은 HTML의 태그나 최소의 기능을 가진 기능의 커스텀 태그 컴포넌트
+
+- __Molecules__
+  + Atom들을 최소의 역할을 수행할 수 있게 합한 그룹
+  + 입력을 받기 위한 form + label + input이 해당
+
+- __Organisms__
+  + 배치를 위한 layout 단위로 하나의 인터페스를 형성하는 그룹
+
+- __Templates__
+  + 실제 Organisms들을 레이아웃이나 데이터 흐름을 연결
+  
+- __Pages__
+  + 정의된 Template에 데이터를 넣어 뷰를 완성시키는 단계
