@@ -50,7 +50,7 @@
   + 오랜 기간의 디자인 설계
   + depth가 깊은 폴더구조
 
-<img src = "https://media.vlpt.us/images/thsoon/post/b9aa9272-b181-4831-9844-79e3f8124b3c/image.png" width = "400px">
+<img src = "https://media.vlpt.us/images/thsoon/post/b9aa9272-b181-4831-9844-79e3f8124b3c/image.png" width = "600px">
 
 - __Atoms__
   + 해당 설계의 최소 단위
