@@ -5,12 +5,13 @@
 - [React Design Pattern](#react-design-pattern)
   + [Presentational & Container Pattern](#1-presentational--container-pattern)
   + [Atomic Pattern](#2-atomic-pattern)
+- [Redux](https://github.com/JeonJiyoun/ReactTodo/wiki/Redux)
 
 ## ⚙Setting
 [Notion](https://www.notion.so/Webpack-Babel-Typescript-a488d838ff4047959f5b2440e233000b) 을 참고하여 
 **React** 에 _TypeScript_, _Babel_, _Webpack_ 을 적용한 프로젝트 세팅을 완료 하였다.
 
-- [ ] Redux 적용하기
+- [x] Redux 적용하기
 
 
 
