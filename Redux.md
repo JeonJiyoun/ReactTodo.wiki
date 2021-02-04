@@ -12,13 +12,16 @@ https://redux.js.org/tutorials/fundamentals/part-5-ui-react#presentational-and-c
 https://velog.io/@velopert/react-redux-hooks
 
 ### 1. Ducks 패턴🦆     
-⚪ 기존 리덕스 폴더구조 > **구조**중심    
-***action*** 폴더   
-***reducer*** 폴더    
-***store***   
-들을 **따로** 관리
+⚪ 기존 리덕스 폴더구조 > **구조**중심  
+ -  ***action*** 폴더   
+   ***reducer*** 폴더    
+   ***store***   
+   들을 **따로** 관리
 
-- 한 기능과 관련된 여러개의 파일을 수정해야 함
+- 한 기능과 관련된 여러개의 파일을 수정해야 함  
+
+<br/>
+
 
 
 🟢 덕스패턴 적용한 폴더구조 > **기능**중심      
