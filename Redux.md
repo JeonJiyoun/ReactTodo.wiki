@@ -11,7 +11,7 @@ https://www.notion.so/React-Redux-c1239ad6780f4a70a5fd52ad1f6815f2
 https://redux.js.org/tutorials/fundamentals/part-5-ui-react#presentational-and-container-components   
 https://velog.io/@velopert/react-redux-hooks
 
-### 1. Ducks 패턴
+### 1. 🦆Ducks 패턴
 - 연관된 action types, action creator, reducer 들을 **하나의 파일**에 작성 
   + reducer : `export default`
   + action creator : `export`
